@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-11-29T21:15:06+07:00",
+  "agen": "kerja",
+  "tugas": "Revisi video promosi LogikaKu: tanpa suara orang dan tampilkan juga versi desktop, tidak semuanya HP",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Suara orang dihapus, musik tetap. Screenshot desktop 1440 diambil dari versi demo dan dipasang sebagai mockup jendela browser: di versi horizontal pada adegan pembuka, '10 modul', dan 'laptop & HP'; di versi vertikal pada adegan 'laptop & HP'. Kedua video dirender ulang.",
+  "hasil": ["Library kerja/logikaku/promo/logikaku-promo-30s-9x16.mp4", "Library kerja/logikaku/promo/logikaku-promo-30s-16x9.mp4"]
+}
