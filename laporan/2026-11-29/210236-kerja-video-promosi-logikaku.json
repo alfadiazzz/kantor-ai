@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-11-29T21:02:36+07:00",
+  "agen": "kerja",
+  "tugas": "Buat video animasi promosi web LogikaKu 30 detik, vertikal 9:16, dengan musik, mengikuti video referensi",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Video 30 detik 1080x1920 selesai dengan gaya kinetic typography seperti referensi: kata cepat ber-motion blur, transisi blob cair, kartu fitur, tiga HP, mode gelap, kata kilat di ketukan, dan end card logo Sirkuit L dengan 10 LED menyala. Screenshot diambil ulang 3x dari versi demo supaya tajam. Musik 120 BPM dan efek suara dibuat sendiri secara sintetis, tanpa musik berhak cipta.",
+  "hasil": ["Library kerja/logikaku/promo/logikaku-promo-30s-9x16.mp4", "Library kerja/logikaku/promo/sampul.jpg", "Library kerja/logikaku/promo/sumber/ (promo.html, musik.py)"]
+}
