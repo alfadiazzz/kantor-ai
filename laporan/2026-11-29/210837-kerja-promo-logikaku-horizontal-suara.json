@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-11-29T21:08:37+07:00",
+  "agen": "kerja",
+  "tugas": "Buat versi horizontal video promosi LogikaKu dan tambahkan suara orang seperti referensi",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Versi horizontal 1920x1080 dibuat dengan tata letak tiap adegan disusun ulang. Voice-over Bahasa Indonesia direkam di Mac memakai suara bawaan macOS Damayanti (alternatif suara neural Piper disimpan), dicampur ke musik dengan ducking otomatis. Versi vertikal juga diperbarui dengan suara orang.",
+  "hasil": ["Library kerja/logikaku/promo/logikaku-promo-30s-16x9.mp4", "Library kerja/logikaku/promo/logikaku-promo-30s-9x16.mp4", "Library kerja/logikaku/promo/sumber/suara/"]
+}
