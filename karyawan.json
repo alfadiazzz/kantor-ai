@@ -42,6 +42,13 @@
     "jam_kerja": "08:00–16:00"
   },
   {
+    "id": "trading",
+    "nama": "Trading",
+    "departemen": "Trading",
+    "tugas": "Mengurus bot sinyal saham BEI (paper trading saja) di Mac Syahrial: memperbaiki bug, strategi, backtest, screening, dan analisis portofolio",
+    "jam_kerja": "08:00–16:00"
+  },
+  {
     "id": "kebersihan",
     "nama": "Kebersihan",
     "departemen": "Kebersihan",

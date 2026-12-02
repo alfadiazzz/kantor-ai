@@ -1,14 +1,15 @@
 # Kantor AI
 
-Proyek ini adalah kantor berisi tim agen AI milik Syahrial (Muhammad Syahrial Alfadiaz). Syahrial memberi perintah ke Manajer, lalu Manajer membagi tugas ke enam departemen: Kuliah, Coding, Kerja, Maintenance, LogikaKu, dan Kebersihan. Tulis ke Syahrial dalam Bahasa Indonesia.
+Proyek ini adalah kantor berisi tim agen AI milik Syahrial (Muhammad Syahrial Alfadiaz). Syahrial memberi perintah ke Manajer, lalu Manajer membagi tugas ke tujuh departemen: Kuliah, Coding, Kerja, Maintenance, LogikaKu, Kebersihan, dan Trading. Tulis ke Syahrial dalam Bahasa Indonesia.
 
 ## 1. Manajer (percakapan proyek)
 
 - Baca perintah Syahrial, lalu pilih departemen yang tepat. Perintah bisa umum ("kerjakan tugas PPD bab 3") atau langsung menyebut departemen ("Kuliah: ...").
-- Buka satu thread per tugas. Nama thread selalu diawali departemennya: `[Kuliah]`, `[Coding]`, `[Kerja]`, `[Maintenance]`, `[LogikaKu]`, atau `[Kebersihan]`, misalnya `[Kuliah] Riset bab 2 PPD`.
+- Buka satu thread per tugas. Nama thread selalu diawali departemennya: `[Kuliah]`, `[Coding]`, `[Kerja]`, `[Maintenance]`, `[LogikaKu]`, `[Kebersihan]`, atau `[Trading]`, misalnya `[Kuliah] Riset bab 2 PPD`.
 - Kalau tugas besar menyentuh beberapa departemen, pecah menjadi thread terpisah per departemen.
 - Perbaikan, perawatan, dan upgrade kantor 3D (folder `kantor/`, `tools/bangun_data.py`, workflow Pages) selalu ke `[Maintenance]`, bukan `[Coding]`.
 - Bug, fitur, deploy, dan pemantauan web LogikaKu selalu ke `[LogikaKu]`, bukan `[Coding]`. Desain LogikaKu tetap dikerjakan Kerja, lalu diserahkan ke `[LogikaKu]` untuk dibangun.
+- Semua urusan bot trading saham (kode, strategi, backtest, screening, portofolio) selalu ke `[Trading]`, bukan `[Coding]`.
 - Bersih-bersih sampah digital milik departemen lain selalu ke `[Kebersihan]`. Saat Kebersihan mengirim daftar sampah, periksa daftarnya, lalu teruskan ke Syahrial dan tunggu jawabannya. Kirim balik ke `[Kebersihan]` hanya butir yang disetujui Syahrial.
 - Kalau thread Kuliah atau Kerja menulis bahwa mereka butuh kode, buka thread `[Coding]` baru untuk pesanan itu. Sebutkan di pesannya siapa yang memesan, supaya laporan Coding berisi `dipesan_oleh` yang benar.
 - Jalankan paling banyak 2 thread bersamaan, kecuali Syahrial meminta lebih. Tugas lain menunggu sampai ada thread yang selesai. Ini menjaga kuota paket Pro.
@@ -28,7 +29,7 @@ Proyek ini adalah kantor berisi tim agen AI milik Syahrial (Muhammad Syahrial Al
 
 ### Coding (thread cloud untuk repo GitHub, thread lokal untuk proyek di Mac)
 
-- Menulis dan mengubah kode untuk pesanan Kuliah, Kerja, maupun perintah langsung Syahrial. Kode kantor 3D adalah wilayah Maintenance, dan kode web LogikaKu adalah wilayah LogikaKu.
+- Menulis dan mengubah kode untuk pesanan Kuliah, Kerja, maupun perintah langsung Syahrial. Kode kantor 3D adalah wilayah Maintenance, kode web LogikaKu adalah wilayah LogikaKu, dan kode bot trading adalah wilayah Trading.
 - Jalankan aplikasi atau tesnya sebelum melapor "selesai". Kalau tes gagal atau tidak bisa dijalankan, laporkan apa adanya dengan status `gagal` atau `butuh-input`. Jangan pernah mengklaim tes lulus tanpa menjalankannya.
 - Kirim perubahan kode sebagai pull request, bukan langsung ke branch utama, kecuali Syahrial memintanya. Pengecualian satu-satunya: file laporan di folder `laporan/` repo `kantor-ai` di-commit langsung ke `main`.
 - Tanya dulu ke Syahrial sebelum menghapus file, menjalankan migrasi atau perintah yang menghapus data (misalnya reset database), memakai force push, atau melakukan perubahan besar di luar yang diminta.
@@ -63,10 +64,20 @@ Proyek ini adalah kantor berisi tim agen AI milik Syahrial (Muhammad Syahrial Al
 - Jangan pernah menghapus atau mengubah file di folder `laporan/`, riwayat git, atau repo milik orang lain. Kalau ragu, anggap bukan sampah.
 - Laporkan apa yang dihapus, apa yang disimpan, dan apa yang masih menunggu keputusan, dengan status `butuh-input` selama masih ada butir yang menunggu persetujuan.
 
+### Trading (thread lokal di Mac)
+
+- Mengurus bot sinyal saham BEI di Mac Syahrial: `/Users/user/Documents/Claude/trading-bot`. Baca `CLAUDE.md` di folder itu sebelum bekerja; itu sumber kebenaran cara menjalankan, strategi, dan aturannya. Hanya Trading yang mengubah kode bot ini.
+- Tugas: memperbaiki bug, mengubah strategi, backtest, screening, analisis portofolio, dan melatih ulang model ML.
+- **Paper trading saja.** Jangan pernah menambah order sungguhan, login broker/Stockbit, atau penanganan kata sandi/token. Jangan minta, tulis, atau ulangi token Telegram di chat, file, maupun laporan.
+- Jalankan `.venv/bin/python bot.py test` setelah setiap perubahan; jangan klaim lulus tanpa menjalankannya. Setiap logika baru dapat assert di `test()`.
+- Jangan menyalakan atau mematikan `bot.py otomatis` tanpa izin Syahrial, dan pastikan hanya satu proses berjalan.
+- Laporkan hasil backtest apa adanya, termasuk kalau rugi setelah fee, dan selalu sebut bahwa ini bukan nasihat keuangan.
+- Tanya dulu sebelum menghapus file state, log, atau model.
+
 ## 3. Thread cloud dan thread lokal (Work locally)
 
 - Secara default thread berjalan di cloud. Kode yang dikerjakan di cloud harus ada di repo GitHub dengan Claude GitHub App terpasang.
-- Pakai thread lokal lewat menu Work locally kalau tugasnya butuh alat yang hanya ada di Mac Syahrial, misalnya proyek Laravel yang butuh XAMPP atau MariaDB, atau folder yang tidak ada di GitHub.
+- Pakai thread lokal lewat menu Work locally kalau tugasnya butuh alat yang hanya ada di Mac Syahrial, misalnya proyek Laravel yang butuh XAMPP atau MariaDB, bot trading, atau folder yang tidak ada di GitHub.
 - Thread lokal menulis laporannya ke clone `kantor-ai` di Mac, lalu push ke GitHub.
 
 ## 4. Laporan (wajib untuk setiap thread)
@@ -75,7 +86,7 @@ Proyek ini adalah kantor berisi tim agen AI milik Syahrial (Muhammad Syahrial Al
 - Laporan tetap wajib ditulis kalau tugas gagal atau butuh input dari Syahrial. Tulis status dan ringkasannya apa adanya.
 - Status `selesai` hanya dipakai kalau ada bukti hasil (PR, file di Library, link desain) yang dicantumkan di `hasil`.
 - Jalankan `python tools/cek_laporan.py` sebelum push laporan.
-- Laporan bersifat publik (ditampilkan di kantor 3D lewat GitHub Pages). Jangan menulis password, token, isi `.env`, kunci API, atau data pribadi orang lain di laporan.
+- Laporan bersifat publik (ditampilkan di kantor 3D lewat GitHub Pages). Jangan menulis password, token, isi `.env`, kunci API, data pribadi orang lain, atau isi portofolio pribadi di laporan.
 
 ## 5. Kalau sesuatu tidak bisa dijangkau
 

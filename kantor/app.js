@@ -14,7 +14,7 @@ const WARNA = {
   gelap: 0x121a33, gelap2: 0x0e1530, meja: 0x2c3e70, sodium: 0xffb347, layar: 0x5ad1ff,
   merah: 0xff5d6c, krem: 0xe8dcc0, redup: 0x7f93c9, kulit: 0xa8775a,
 };
-const BAJU = { manajer: '#c9b9e8', kuliah: '#e8dcc0', coding: '#3a4f8a', kerja: '#ff8f6b', maintenance: '#7fd1b9', logikaku: '#b6c46a', kebersihan: '#3fa69a' };
+const BAJU = { manajer: '#c9b9e8', kuliah: '#e8dcc0', coding: '#3a4f8a', kerja: '#ff8f6b', maintenance: '#7fd1b9', logikaku: '#b6c46a', kebersihan: '#3fa69a', trading: '#f2c14e' };
 const BAJU_LAIN = ['#7fd1b9', '#d98fb0', '#b6c46a', '#8fb3ff'];
 const LABEL = {
   kosong: null,
@@ -895,6 +895,57 @@ function bangunRuangManajer(r, meja) {
   bola(0.45, 0x4f8a6b, x1 - 0.45, 0.95, z1 - 0.45); bola(0.3, 0x3f7a5e, x1 - 0.3, 1.3, z1 - 0.55);
 }
 
+// ---------------------------------------------------------------- hiasan Trading
+// Satu tekstur grafik lilin (candlestick) dipakai bersama oleh semua layar Trading.
+let teksturLilin = null;
+function grafikLilin() {
+  if (teksturLilin) return teksturLilin;
+  teksturLilin = teksturKanvas(256, 160, (g, w, h) => {
+    g.fillStyle = '#0b1226'; g.fillRect(0, 0, w, h);
+    g.strokeStyle = 'rgba(127,147,201,0.18)'; g.lineWidth = 1;
+    for (let y = 20; y < h; y += 28) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
+    const r = acak(7); let harga = 100;
+    for (let i = 0; i < 11; i++) {
+      const buka = harga, tutup = harga + (r() - 0.38) * 16, tinggi = Math.max(buka, tutup) + 3 + r() * 5, rendah = Math.min(buka, tutup) - 3 - r() * 5;
+      harga = tutup;
+      const x = 12 + i * 22, y = (v) => h - 16 - (v - 70) * 1.3, naik = tutup >= buka;
+      g.strokeStyle = g.fillStyle = naik ? '#3ee08f' : '#ff5d6c';
+      g.beginPath(); g.moveTo(x + 7, y(tinggi)); g.lineTo(x + 7, y(rendah)); g.lineWidth = 3; g.stroke();
+      g.fillRect(x, Math.min(y(buka), y(tutup)), 14, Math.max(4, Math.abs(y(buka) - y(tutup))));
+    }
+  });
+  return teksturLilin;
+}
+
+/** Gaya Trading yang sedang diuji (sementara, untuk contoh gambar): ?gayaTrading=a atau b. */
+const GAYA_TRADING = new URLSearchParams(location.search).get('gayaTrading') || 'a';
+
+function hiasTrading(grup, lebar) {
+  const mGrafik = new THREE.MeshBasicMaterial({ map: grafikLilin() });
+  if (GAYA_TRADING === 'a') {
+    // dua monitor tambahan di kiri dan kanan monitor utama, sedikit menghadap ke kursi
+    for (const s of [-1, 1]) {
+      const m = new THREE.Group(); m.position.set(-0.2 + s * 0.98, 1.5, 0.05); m.rotation.y = -s * 0.35; grup.add(m);
+      kotak(0.9, 0.56, 0.05, 0x0a0f22, 0, 0, 0, m);
+      kotak(0.84, 0.5, 0.01, mGrafik, 0, 0, -0.035, m, false).rotation.y = Math.PI;
+      kotak(0.06, 0.3, 0.06, 0x0a0f22, 0, -0.32, 0.03, m);
+    }
+    // monitor utama juga menampilkan grafik
+    kotak(0.92, 0.54, 0.01, mGrafik, -0.2, 1.5, 0.105, grup, false).rotation.y = Math.PI;
+  } else {
+    // papan grafik berdiri di samping meja + patung banteng kecil di meja
+    const p = new THREE.Group(); p.position.set(lebar / 2 + 0.7, 0, -0.1); p.rotation.y = -0.5; grup.add(p);
+    for (const s of [-1, 1]) kotak(0.06, 1.9, 0.06, 0x3a4566, s * 0.7, 0.95, 0, p);
+    kotak(1.6, 1.0, 0.06, 0x0a0f22, 0, 1.55, 0, p);
+    kotak(1.5, 0.9, 0.01, mGrafik, 0, 1.55, -0.04, p, false).rotation.y = Math.PI;
+    const b = new THREE.Group(); b.position.set(-0.55, 1.05, -0.3); b.scale.setScalar(1.5); grup.add(b);
+    const mEmas = mat(0xf2c14e, { r: 0.35, m: 0.7 });
+    kotak(0.3, 0.14, 0.13, mEmas, 0, 0.12, 0, b); kotak(0.12, 0.12, 0.11, mEmas, -0.19, 0.17, 0, b);
+    for (const [dx, dz] of [[-0.1, -0.04], [0.1, -0.04], [-0.1, 0.04], [0.1, 0.04]]) kotak(0.03, 0.06, 0.03, mEmas, dx, 0.03, dz, b);
+    for (const s of [-1, 1]) kotak(0.02, 0.02, 0.08, mEmas, -0.23, 0.25, s * 0.04, b).rotation.x = s * 0.6;
+  }
+}
+
 // ---------------------------------------------------------------- meja + karakter
 const target = []; // mesh yang bisa diklik
 
@@ -934,6 +985,7 @@ function bangunMeja(k, x, z, indeks) {
       kotak(0.05, 0.05, 0.01, mLed, sx + 0.13, 0.8 - i * 0.22, 0.36, grup, false);
     }
   }
+  if (k.id === 'trading') hiasTrading(grup, lebar);
   // kursi
   kotak(0.7, 0.08, 0.7, WARNA.gelap2, 0, 0.55, -0.95, grup); kotak(0.7, 0.9, 0.08, WARNA.gelap2, 0, 1.05, -1.3, grup);
   tabung(0.05, 0.05, 0.5, WARNA.gelap2, 0, 0.27, -0.95, grup);
