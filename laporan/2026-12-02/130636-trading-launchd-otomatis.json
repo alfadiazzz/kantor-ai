@@ -1,0 +1,14 @@
+{
+  "waktu": "2026-12-02T13:06:36+07:00",
+  "agen": "trading",
+  "tugas": "Membuat bot trading (paper trading) menyala otomatis saat login lewat launchd di Mac, tanpa dijalankan manual dari terminal",
+  "dipesan_oleh": "syahrial",
+  "status": "butuh-input",
+  "ringkasan": "LaunchAgent com.syahrial.tradingbot (RunAtLoad + KeepAlive, caffeinate -i, log ke bot.log), wrapper jalankan.sh yang membaca token Telegram dari macOS Keychain, dan skrip kontrol bot-launchd.sh (pasang/mulai/berhenti/ulang/status/log) sudah dibuat. Diuji: bot.py test lulus lewat wrapper, dan job launchd uji bisa membaca folder bot, venv, dan Keychain. Belum diaktifkan: menunggu izin Syahrial untuk memasang LaunchAgent, dan token Telegram baru (setelah revoke) dimasukkan sendiri oleh Syahrial ke Keychain. Kredensial tidak ikut. Bukan nasihat keuangan.",
+  "hasil": [
+    "trading-bot/com.syahrial.tradingbot.plist",
+    "trading-bot/jalankan.sh",
+    "trading-bot/bot-launchd.sh",
+    "Bagian 'Jalan otomatis lewat launchd' di trading-bot/CLAUDE.md"
+  ]
+}
