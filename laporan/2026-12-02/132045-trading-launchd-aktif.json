@@ -1,0 +1,14 @@
+{
+  "waktu": "2026-12-02T13:20:45+07:00",
+  "agen": "trading",
+  "tugas": "Mengaktifkan bot trading (paper trading) lewat launchd supaya tidak perlu dijalankan manual dari terminal",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Atas izin Syahrial, LaunchAgent com.syahrial.tradingbot dipasang dan berjalan sejak 2 Des 2026 13:19 WIB, dengan tepat satu proses bot.py otomatis dan sesi trading berjalan di log. Percobaan pertama gagal (exit 126) karena privasi macOS melarang bash dari launchd membaca file di ~/Documents. Perbaikannya: wrapper disalin ke ~/Library/Application Support/trading-bot/. Token Telegram dibaca dari Keychain dan tidak tercatat di log. Kredensial tidak ikut. Restart otomatis setelah crash belum diuji dengan sengaja. Bukan nasihat keuangan.",
+  "hasil": [
+    "trading-bot/com.syahrial.tradingbot.plist (aktif di ~/Library/LaunchAgents)",
+    "trading-bot/jalankan.sh",
+    "trading-bot/bot-launchd.sh",
+    "trading-bot/bot.log"
+  ]
+}
