@@ -917,22 +917,21 @@ function grafikLilin() {
   return teksturLilin;
 }
 
-/** Gaya Trading yang sedang diuji (sementara, untuk contoh gambar): ?gayaTrading=a atau b. */
-const GAYA_TRADING = new URLSearchParams(location.search).get('gayaTrading') || 'a';
-
+/** Meja Trading: tiga monitor grafik, papan grafik berdiri, dan patung banteng emas. */
 function hiasTrading(grup, lebar) {
   const mGrafik = new THREE.MeshBasicMaterial({ map: grafikLilin() });
-  if (GAYA_TRADING === 'a') {
+  {
     // dua monitor tambahan di kiri dan kanan monitor utama, sedikit menghadap ke kursi
     for (const s of [-1, 1]) {
-      const m = new THREE.Group(); m.position.set(-0.2 + s * 0.98, 1.5, 0.05); m.rotation.y = -s * 0.35; grup.add(m);
+      const m = new THREE.Group(); m.position.set(-0.2 + s * 0.98, 1.58, 0.32); m.rotation.y = -s * 0.35; grup.add(m);
       kotak(0.9, 0.56, 0.05, 0x0a0f22, 0, 0, 0, m);
       kotak(0.84, 0.5, 0.01, mGrafik, 0, 0, -0.035, m, false).rotation.y = Math.PI;
-      kotak(0.06, 0.3, 0.06, 0x0a0f22, 0, -0.32, 0.03, m);
+      kotak(0.06, 0.38, 0.06, 0x0a0f22, 0, -0.36, 0.03, m);
     }
     // monitor utama juga menampilkan grafik
     kotak(0.92, 0.54, 0.01, mGrafik, -0.2, 1.5, 0.105, grup, false).rotation.y = Math.PI;
-  } else {
+  }
+  {
     // papan grafik berdiri di samping meja + patung banteng kecil di meja
     const p = new THREE.Group(); p.position.set(lebar / 2 + 0.7, 0, -0.1); p.rotation.y = -0.5; grup.add(p);
     for (const s of [-1, 1]) kotak(0.06, 1.9, 0.06, 0x3a4566, s * 0.7, 0.95, 0, p);

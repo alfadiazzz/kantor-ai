@@ -157,3 +157,16 @@ test('menganggur hanya untuk kosong dan selesai', () => {
   assert.ok(menganggur('kosong') && menganggur('selesai'));
   assert.ok(!menganggur('dikerjakan') && !menganggur('butuh-input') && !menganggur('gagal'));
 });
+
+test('tata meja: enam departemen (termasuk Trading) mengisi dua baris penuh', () => {
+  const k = (id) => ({ id });
+  const ids = ['kuliah', 'coding', 'kerja', 'maintenance', 'logikaku', 'trading'];
+  const meja = tataMeja([k('manajer'), ...ids.map(k), k('kebersihan')]).meja;
+  const m = Object.fromEntries(meja.map((d) => [d.id, d]));
+  assert.equal(m.trading.z, m.maintenance.z, 'Trading di baris kedua');
+  assert.equal(+m.trading.x.toFixed(2), +m.kerja.x.toFixed(2), 'Trading di kolom ketiga, di bawah Kerja');
+  for (const id of ids) {
+    assert.ok(m[id].x + AREA.lebar / 2 < LORONG_X - 0.5, `${id}: lorong kanan tetap bebas`);
+    assert.ok(m[id].z + AREA.dalam - 1 < -0.5, `${id}: area tetap di separuh belakang`);
+  }
+});
