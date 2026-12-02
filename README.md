@@ -1,6 +1,6 @@
 # kantor-ai
 
-Arsip laporan dan aturan Kantor AI: Manajer membagi tugas ke departemen Kuliah, Coding, Kerja, Maintenance, LogikaKu, dan Kebersihan, dan setiap tugas meninggalkan satu file laporan di sini.
+Arsip laporan dan aturan Kantor AI: Manajer membagi tugas ke departemen Kuliah, Coding, Kerja, Maintenance, LogikaKu, Kebersihan, dan Trading, dan setiap tugas meninggalkan satu file laporan di sini.
 
 | File | Isi |
 |---|---|
