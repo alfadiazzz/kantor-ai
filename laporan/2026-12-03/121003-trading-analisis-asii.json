@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-12-03T12:10:03+07:00",
+  "agen": "trading",
+  "tugas": "Analisis teknikal saham ASII (Astra International) dengan alat bot trading",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Tren menengah ASII naik (di atas EMA20/50/200, RSI 58), sedang koreksi ke 5.600 dari puncak 5.900; support 5.450-5.475, resisten 5.775 dan 5.900. Screening bot lolos, status hold AMAN, tidak ada sinyal ORB hari ini. Backtest ORB 60 hari: 8 trade, 2 menang, +0,56% setelah fee (5m); sampel kecil. Data intraday belum final. Bukan nasihat keuangan.",
+  "hasil": ["Library: analisis-ASII-2026-12-03.md", "Backtest: bot.py backtest ASII.JK (5m dan 15m)"]
+}
