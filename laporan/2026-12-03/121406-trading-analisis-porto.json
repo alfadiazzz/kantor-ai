@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-12-03T12:14:06+07:00",
+  "agen": "trading",
+  "tugas": "Analisis portofolio saham pribadi Syahrial dengan aturan hold bot trading",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Portofolio dianalisis dengan nilai_hold() bot (trailing stop, EMA20/50, RSI) memakai data harian Yahoo. Rincian portofolio sengaja tidak ditulis di laporan publik ini; hasilnya ada di Library proyek. Bukan nasihat keuangan.",
+  "hasil": ["Library: analisis-porto-2026-12-03.md"]
+}
