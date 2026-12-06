@@ -1,0 +1,9 @@
+{
+  "waktu": "2026-12-06T17:08:50+07:00",
+  "agen": "logikaku",
+  "tugas": "Siapkan bahan yang perlu diberikan ke model AI lain supaya bisa ikut mengerjakan LogikaKu",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Dibuat panduan satu berkas: gambaran aplikasi, repo dan alamat, struktur kode, cara menjalankan dan menguji, aturan kerja, keputusan desain, status, dan pekerjaan berikutnya. Kredensial tidak ikut.",
+  "hasil": ["Library coding/logikaku/panduan-untuk-ai-lain.md"]
+}
