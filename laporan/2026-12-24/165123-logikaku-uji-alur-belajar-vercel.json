@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-24T16:51:23+07:00",
+  "agen": "logikaku",
+  "tugas": "Uji alur belajar LogikaKu di situs Vercel, ukuran desktop dan HP",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Versi yang diuji commit 10a9325, PR #29 sudah di-merge. Alur daftar sampai sertifikat jalan dengan satu akun uji yang disetujui Syahrial. Ada 10 temuan: 4 sedang, 6 ringan. Kode tidak diubah dan tidak ada data yang dihapus. Email lupa sandi, akun guru, dan HP sungguhan belum diuji.",
+  "hasil": [
+    "Library coding/logikaku/uji-vercel-2026-12-24/hasil-uji.md",
+    "Library coding/logikaku/uji-vercel-2026-12-24/temuan/ (tangkapan layar)"
+  ]
+}
