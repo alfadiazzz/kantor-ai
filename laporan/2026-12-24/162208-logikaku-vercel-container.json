@@ -4,7 +4,7 @@
   "tugas": "Siapkan LogikaKu di Vercel pindah dari runtime PHP yang diarsipkan ke container, setelah Syahrial memilih Vercel + Brevo",
   "dipesan_oleh": "syahrial",
   "status": "selesai",
-  "ringkasan": "PR di-merge Syahrial dan versi container sudah tayang di Vercel dengan PHP 8.3.38. Halaman utama, berkas statis, dan koneksi database normal setelah database Supabase di-restart. 40 tes Laravel dan uji container dengan Postgres lulus. Pengiriman email lupa kata sandi lewat Brevo belum diuji.",
+  "ringkasan": "PR di-merge Syahrial dan versi container sudah tayang di Vercel dengan PHP 8.3.38. Halaman utama, berkas statis, dan koneksi database normal setelah database Supabase di-restart. 40 tes Laravel dan uji container dengan Postgres lulus. Email lupa kata sandi lewat Brevo sudah dicoba Syahrial dan masuk ke kotak utama.",
   "hasil": [
     "PR #29 di repo LogikaKu",
     "https://logikaku-zeta.vercel.app/"
