@@ -3,9 +3,10 @@
   "agen": "logikaku",
   "tugas": "Siapkan LogikaKu di Vercel pindah dari runtime PHP yang diarsipkan ke container, setelah Syahrial memilih Vercel + Brevo",
   "dipesan_oleh": "syahrial",
-  "status": "butuh-input",
-  "ringkasan": "PR sudah dibuka. 40 tes Laravel lulus dan container jalan dengan SQLite. Uji Postgres berjalan di CI, dan deploy di Vercel belum dicoba. Menunggu Syahrial menyalakan ulang database Supabase dan merge PR.",
+  "status": "selesai",
+  "ringkasan": "PR di-merge Syahrial dan versi container sudah tayang di Vercel dengan PHP 8.3.38. Halaman utama, berkas statis, dan koneksi database normal setelah database Supabase di-restart. 40 tes Laravel dan uji container dengan Postgres lulus. Pengiriman email lupa kata sandi lewat Brevo belum diuji.",
   "hasil": [
-    "PR #29 di repo LogikaKu"
+    "PR #29 di repo LogikaKu",
+    "https://logikaku-zeta.vercel.app/"
   ]
 }
