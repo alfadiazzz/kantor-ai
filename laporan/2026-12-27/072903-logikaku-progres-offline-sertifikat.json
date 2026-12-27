@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-27T07:29:03+07:00",
+  "agen": "logikaku",
+  "tugas": "Perbaiki progres offline yang hilang dan sertifikat yang bisa diunduh tanpa lulus di web LogikaKu",
+  "dipesan_oleh": "manajer",
+  "status": "selesai",
+  "ringkasan": "Progres materi dan latihan yang dibuat saat offline sekarang disimpan di perangkat lalu dikirim saat online lagi. Tautan ?demo tidak lagi memberi sertifikat atau layar lulus palsu ke akun siswa, dan versi demo GitHub Pages tetap jalan. 49 tes Laravel dan 20 tes browser lulus. PR belum di-merge, jadi perbaikan belum tayang. Jawaban kuis saat offline masih harus dikirim ulang oleh siswa.",
+  "hasil": [
+    "PR #33 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/33",
+    "Library: coding/logikaku/offline-sertifikat-2026-12-27/"
+  ]
+}
