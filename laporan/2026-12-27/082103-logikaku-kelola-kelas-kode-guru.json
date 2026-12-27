@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-27T08:21:03+07:00",
+  "agen": "logikaku",
+  "tugas": "Lengkapi pengelolaan kelas dan lindungi data siswa (temuan 1 sampai 5 dan 15 uji Dasbor Guru)",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Siswa menyetujui data yang terlihat sebelum bergabung dan bisa keluar kelas. Guru bisa mengeluarkan siswa serta mengganti nama dan kode kelas. Status siswa, CSV, dan tampilan HP diperbaiki. Akun guru ditolak sebagai anggota kelas, dan pendaftarannya butuh kode undangan sesuai pilihan Syahrial. 78 tes PHP dan 29 tes browser lulus secara lokal. Tanpa migrasi. PR belum di-merge; kode undangan perlu diisi di Vercel lebih dulu.",
+  "hasil": [
+    "PR #37 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/37",
+    "Tangkapan layar di Library coding/logikaku/kelola-kelas-2026-12-27/"
+  ]
+}
