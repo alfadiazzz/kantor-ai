@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-27T07:29:01+07:00",
+  "agen": "logikaku",
+  "tugas": "Uji Dasbor Guru, gabung kelas dengan kode benar, dan pembatasan akses siswa serta guru lain",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Diuji lokal dengan database uji, di ukuran desktop dan HP. Alur utama jalan. Siswa ditolak membuka data guru, dan guru ditolak membuka kelas guru lain. Ada 15 temuan: 5 sedang, 10 ringan. Kode tidak diubah. Alur guru di situs yang tayang belum diuji karena perlu membuat akun di database produksi, menunggu keputusan Syahrial.",
+  "hasil": [
+    "Library: coding/logikaku/uji-dasbor-guru-2026-12-27/hasil-uji.md",
+    "Library: coding/logikaku/uji-dasbor-guru-2026-12-27/temuan/ (tangkapan layar)"
+  ]
+}
