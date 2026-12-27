@@ -1,0 +1,11 @@
+{
+  "waktu": "2026-12-27T07:29:07+07:00",
+  "agen": "logikaku",
+  "tugas": "Sembunyikan kunci jawaban kuis LogikaKu dari browser sebelum siswa menjawab",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Kunci dan penjelasan kuis pindah ke server dan baru dikirim per soal setelah dijawab. 56 tes API lulus, 16 tes browser lulus (satu sempat gagal karena batas pendaftaran, lulus setelah tes dirapikan), dan kuis 10 modul dicoba di versi server lokal dan demo. PR belum di-merge, jadi belum tayang. Kunci tetap terbaca di versi demo GitHub Pages dan di kode repo yang publik.",
+  "hasil": [
+    "PR #34 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/34"
+  ]
+}
