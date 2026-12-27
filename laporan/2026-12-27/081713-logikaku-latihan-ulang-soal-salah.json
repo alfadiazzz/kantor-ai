@@ -4,7 +4,7 @@
   "tugas": "Tambah pembahasan soal yang salah di hasil kuis dan latihan ulang khusus soal yang salah di web LogikaKu",
   "dipesan_oleh": "syahrial",
   "status": "selesai",
-  "ringkasan": "Hasil kuis kini menampilkan tiap soal yang salah dengan pembahasan dan tautan materi, dan ada latihan ulang yang tidak mengubah nilai atau membuka modul. 32 tes browser lulus (desktop, HP, keyboard, mode demo). Belum tayang: PR menunggu merge setelah PR bank soal kuis, dan branch-nya masih perlu disesuaikan setelah PR itu ada. Daftar soal salah tersimpan di perangkat siswa, belum di akun.",
+  "ringkasan": "Hasil kuis kini menampilkan tiap soal yang salah dengan pembahasan dan tautan materi, dan ada latihan ulang yang tidak mengubah nilai atau membuka modul. Sudah digabung dengan bank soal kuis (PR #38); 35 tes browser dan 63 tes server lulus. Belum tayang: menunggu merge, PR #38 dulu lalu PR #36. Daftar soal salah tersimpan di perangkat siswa, belum di akun.",
   "hasil": [
     "PR #36 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/36",
     "Tangkapan layar di Library coding/logikaku/latihan-ulang-2026-12-27/"
