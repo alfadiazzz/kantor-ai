@@ -1,0 +1,15 @@
+{
+  "waktu": "2026-12-27T08:18:38+07:00",
+  "agen": "logikaku",
+  "tugas": "Rancang simulator pseudocode interaktif untuk Modul 8 sampai 10 LogikaKu",
+  "dipesan_oleh": "syahrial",
+  "status": "butuh-input",
+  "ringkasan": "Simulator yang kodenya bisa diubah siswa belum ada di web. Tiga contoh tampilan (Jalur arus, Papan memori, Perekam sinyal) dan usulan cara kerjanya sudah dibuat untuk desktop dan HP. Menunggu Syahrial memilih satu tampilan. Kode web belum diubah.",
+  "hasil": [
+    "Library: coding/logikaku/simulator-pseudocode/usulan.md",
+    "Library: coding/logikaku/simulator-pseudocode/gambar/perbandingan.png",
+    "Library: coding/logikaku/simulator-pseudocode/a-jalur-arus.html",
+    "Library: coding/logikaku/simulator-pseudocode/b-papan-memori.html",
+    "Library: coding/logikaku/simulator-pseudocode/c-perekam-sinyal.html"
+  ]
+}
