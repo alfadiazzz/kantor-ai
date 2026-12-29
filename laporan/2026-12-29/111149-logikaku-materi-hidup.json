@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-29T11:11:49+07:00",
+  "agen": "logikaku",
+  "tugas": "Tambahkan peraga bergerak yang bisa dimainkan siswa di materi Modul 2, 5, dan 7 LogikaKu",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "Peraga gerbang AND, OR, NOT, dua rangkaian De Morgan, dan flowchart sudah dibuat dan dicoba di browser ukuran desktop dan HP 390px, mode terang dan gelap. 85 tes Laravel, 50 tes JS, dan 43 tes E2E lulus. Belum tayang karena PR menunggu merge.",
+  "hasil": [
+    "PR #42 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/42",
+    "Gambar hasil di Library coding/logikaku/materi-hidup/"
+  ]
+}
