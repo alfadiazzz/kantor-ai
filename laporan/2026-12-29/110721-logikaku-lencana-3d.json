@@ -1,0 +1,12 @@
+{
+  "waktu": "2026-12-29T11:07:21+07:00",
+  "agen": "logikaku",
+  "tugas": "Buat perayaan lulus kuis dan 10 lencana 3D di web LogikaKu",
+  "dipesan_oleh": "syahrial",
+  "status": "selesai",
+  "ringkasan": "LED dan nilai menyala bertahap saat lulus, lencana berputar 3D dan mengikuti kursor atau jari, tiap modul punya gambar lencana sendiri, dan yang belum didapat tampil sebagai siluet. Hasil belum lulus tetap tenang dan animasi bisa dilewati. 85 tes PHP dan 44 tes JS lulus. Dari 46 tes browser, 45 lulus di putaran penuh; 1 tes baru salah langkah, diperbaiki, lalu lulus saat dijalankan ulang. Belum dicoba di HP sungguhan. PR belum di-merge, jadi belum tayang.",
+  "hasil": [
+    "PR #40 di repo LogikaKu: https://github.com/alfadiazzz/LogikaKu/pull/40",
+    "Library coding/logikaku/lencana-2026-12-29/ (gambar 10 lencana, tampilan, dan video)"
+  ]
+}
